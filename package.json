@@ -17,13 +17,13 @@
     "@codemirror/commands": "6.11.2",
     "@codemirror/merge": "6.13.0",
     "@codemirror/state": "6.7.6",
-    "@codemirror/view": "6.44.2",
-    "@fontsource/atkinson-hyperlegible-mono": "5.3.0",
-    "@fontsource/atkinson-hyperlegible-next": "5.3.0",
+    "@codemirror/view": "6.44.5",
+    "@fontsource/atkinson-hyperlegible-mono": "5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "5.3.1",
     "@iconify-json/fluent-emoji-high-contrast": "1.2.6",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "diff": "9.0.0",
     "esbuild": "0.28.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
